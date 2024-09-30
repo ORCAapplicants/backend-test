@@ -1,0 +1,26 @@
+{
+    "version": "0.1.0",
+    "configurations": [
+        {
+            "name": "LOCAL BACKEND-TEST",
+            "type": "go",
+            "request": "launch",
+            "mode": "auto",
+            "program": "cmd/main.go",
+            "env": {
+                "MYSQL_HOST": "198.251.66.112",
+                "MYSQL_NAME": "TEST",
+                "MYSQL_USER": "usr_db",
+                "MYSQL_PASSWORD": "TmpTmp",                
+                "MYSQL_PORT": "3306",
+                "MYSQL_TIMEOUT": "5s", 
+                "MYSQL_TIMEOUT_QUERY": "5s", 
+                "MYSQL_MAX_CONNECTIONS": "25",
+                "MYSQL_MAX_IDLE_CONNECTIONS": "5", 
+                "MYSQL_MAX_CONNECTION_LIFE_TIME": "5m",
+                "PORT": "5003",
+                "GO_ENV": "dev"
+            }            
+        }
+    ]
+}
