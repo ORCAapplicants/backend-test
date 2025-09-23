@@ -2,7 +2,7 @@
 La siguiente es una prueba para evaluar a los postulantes a programador **Back-end**.
 
 ## INTRODUCCIÓN
-Este repositorio contiene una serie de requerimientos de un Caso Práctico, que busca evaluar las capacidades técnicas del candidato con respecto a las principales funciones y responsabilidades que se requieren dentro del área de Desarrollo de Tecnología de _GCP Global_.
+Este repositorio contiene una serie de requerimientos de un Caso Práctico, que busca evaluar las capacidades técnicas del candidato con respecto a las principales funciones y responsabilidades que se requieren dentro del área de Desarrollo de software de Neology.
 
 #### ¿Qué se busca evaluar?
 Principalmente los siguientes aspectos:
@@ -10,18 +10,21 @@ Principalmente los siguientes aspectos:
 * Calidad del código entregado (estructura y buenas prácticas),
 * Eficiencia de los algoritmos entregados,
 * Familiaridad con Frameworks y plataformas de desarrollo.
+* Familaridad con el desarrollo de pruebas unitarias.
 
 ## IMPORTANTE
-1. Recomendamos emplear un máximo de **3 (tres) horas** y enviar todo lo que puedas.
-2. Se requiere de una **cuenta de GitHub** para realizar este ejercicio.
-3. **Antes de comenzar a programar:**
-    * Realizar un `Fork` de este repositorio (https://github.com/ORCAapplicants/backend-test).
+1. Realizar el ejercicio con spring boot basandose en apis
+2. Estructura del proyecto maven para poder ejecutarse y evaluarlo
+3. Agregar pruebas unitarias (solo las necesarias o puntos más criticos de la funcionalidad)
+4. Recomendamos emplear un máximo de **3 (tres) horas** y enviar todo lo que se pueda entregar en ese rango de tiempo.
+5. Se requiere de una **cuenta de GitHub** para realizar este ejercicio.
+6. **Antes de comenzar a programar:**
+    * Realizar un `Fork` de este repositorio
     * Clonar el fork a su máquina local  `git clone git@github.com:USERNAME/FORKED-PROJECT.git`
     * Crear un `branch` en su cuenta de GitHub utilizando su nombre completo.
-6. **Al finalizar**, existen 2 (dos) opciones para entregar su proyecto:
-    * 1) Realizar un `Commit` de su proyecto, **enviar un `Pull Request` al branch con su NOMBRE**, y notificar a la siguiente dirección de correo electrónico  [developer@gcpglobal.com](mailto:developer@gcpglobal.com).
-    * 2) Crear un archivo comprimido (_.zip_ o _.rar_) de su proyecto y enviar a la siguiente dirección de correo electrónico  [developer@gcpglobal.com](mailto:developer@gcpglobal.com).
-
+7. **Al finalizar**, enviar correo al proyecto con las siguientes instrucciones:
+    * 1) Realizar un `Commit` de su proyecto, **enviar un `Pull Request` al branch con su NOMBRE**, y notificar a la siguiente dirección de correo electrónico  [vmiranda@neology.mx](mailto:vmiranda@neology.mx).
+8. Realizar la prueba tecnica en base al lenguaje de la posición (java o go land)
 ## EJERCICIOS
 
 ### Ejercicio #
